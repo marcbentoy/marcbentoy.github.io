@@ -250,7 +250,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding: var(--s1);
 }
 
-/* ---------- Coming-soon projects: a pill on the illustration frame ---------- */
+/* ---------- Planned projects: a pill on the illustration frame ---------- */
 .cell.soon .ill-frame { position: relative; padding-top: calc(var(--s4) + var(--s-half)); }
 .soon-tag { position: absolute; top: var(--s1); right: var(--s1); display: inline-flex; align-items: center; gap: 6px; background: var(--accent-bg); }
 .soon-tag::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); animation: status-pulse 2s ease-out infinite; }
@@ -331,6 +331,20 @@ ul { margin: 0; padding: 0; list-style: none; }
   .cells article.cell > .ill-frame { grid-column: 1; grid-row: 1 / -1; margin-bottom: 0; }
   .cells article.cell > :not(.ill-frame) { grid-column: 2; }
   .cells article.cell .tags { margin-top: 0; }
+}
+/* A single full-width project on desktop: same split as medium widths, with a larger illustration */
+.cells.one { grid-template-columns: 1fr; }
+@media (min-width: 861px) {
+  .cells.one article.cell {
+    display: grid;
+    grid-template-columns: 340px minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto 1fr;
+    column-gap: var(--s4);
+    row-gap: var(--s1);
+    align-items: start;
+  }
+  .cells.one article.cell > .ill-frame { grid-column: 1; grid-row: 1 / -1; margin-bottom: 0; }
+  .cells.one article.cell > :not(.ill-frame) { grid-column: 2; }
 }
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
 
