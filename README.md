@@ -10,7 +10,8 @@ Plain HTML, CSS and a little JS. No build step, no dependencies.
 ```
 index.html       home: hero, highlights, experience, projects, contact
 projects.html    all projects
-blogs.html       writing
+logs.html       logs index
+notes/           individual plain-HTML log entries
 about.html       about me
 now.html         what I'm doing now
 404.html         not-found page (served by Cloudflare Pages automatically)

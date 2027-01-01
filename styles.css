@@ -183,6 +183,21 @@ ul { margin: 0; padding: 0; list-style: none; }
 .kv dt, .kv .k { font-family: var(--font-mono); font-size: 0.76rem; color: var(--dim); padding-top: var(--s-half); text-transform: lowercase; }
 .kv span:last-child { font-size: 0.94rem; }
 
+/* ---------- Notes (outliner-style logs) ---------- */
+.note-back { align-self: flex-start; font-family: var(--font-mono); font-size: 0.78rem; color: var(--dim); margin-bottom: var(--s1); }
+.note-back:hover { color: var(--accent); }
+.note-meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); font-family: var(--font-mono); font-size: 0.78rem; color: var(--faint); }
+.note-meta .mono { color: var(--dim); }
+.note-body { max-width: 68ch; color: var(--body); }
+.note-tree { display: flex; flex-direction: column; gap: var(--s2); }
+.note-tree li { position: relative; padding-left: var(--s2); line-height: 1.65; }
+.note-tree li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 5px; height: 5px; border-radius: 50%; background: var(--faint); }
+.note-tree > li::before { background: var(--accent); }
+.note-tree ul { display: flex; flex-direction: column; gap: var(--s1); margin-top: var(--s1); margin-left: 2px; padding-left: var(--s2); border-left: 1px solid var(--line-strong); }
+.note-tree ul li { padding-left: var(--s2); color: var(--body); }
+.note-tree ul li::before { background: var(--dim); width: 4px; height: 4px; top: 0.76em; }
+.note-tree ul ul { border-left-color: var(--line); }
+
 /* ---------- Page header ---------- */
 .page-head { padding: var(--s7) var(--s5) var(--s6); display: flex; flex-direction: column; gap: var(--s2); }
 .page-head h1 { font-size: clamp(2rem, 4.4vw, 2.6rem); letter-spacing: -0.035em; }
